@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shine Squad Early Learners Child Care</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:'Nunito', Arial, sans-serif; color:#333; line-height:1.6; }
+
+/* Header */
+header {
+    background:#ff6f91;
+    color:#fff;
+    text-align:center;
+    padding:60px 20px 50px;
+    border-bottom:5px solid #ffca28;
+}
+header img { width:180px; margin-bottom:15px; }
+header h1 { font-size:36px; margin-bottom:10px; }
+header p { font-size:18px; }
+
+/* Buttons */
+.button {
+    display:inline-block;
+    padding:12px 25px;
+    background:#ffca28;
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:12px;
+    box-shadow:0 4px 6px rgba(0,0,0,0.2);
+    transition:all 0.3s ease;
+    margin-top:20px;
+}
+.button:hover { transform: translateY(-2px); box-shadow:0 6px 10px rgba(0,0,0,0.3); }
+
+/* Navigation */
+nav {
+    background:#ff8aa0;
+    text-align:center;
+    padding:14px 0;
+}
+nav a {
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+    margin:0 18px;
+    font-size:16px;
+    transition: color 0.3s;
+}
+nav a:hover { color:#ffca28; }
+
+/* Sections */
+section {
+    padding:80px 20px;
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 0.8s ease-out;
+}
+section.visible { opacity:1; transform:translateY(0); }
+section:nth-of-type(odd) { background:#fff0f5; }
+section:nth-of-type(even) { background:#e0f7fa; }
+
+/* Headings */
+h2 { color:#ff6f91; font-size:28px; margin-bottom:25px; }
+h3 { color:#ff6f91; font-size:22px; margin:15px 0; }
+
+/* Gallery Masonry */
+.gallery {
+    column-count: 3;
+    column-gap: 15px;
+}
+.gallery img {
+    width:100%;
+    margin-bottom:15px;
+    border-radius:15px;
+    border:3px solid #ffca28;
+    opacity:0;
+    transform:translateY(30px);
+    transition: all 0.6s ease, transform 0.3s ease;
+}
+.gallery img.show { opacity:1; transform:translateY(0); }
+.gallery img:hover { transform:scale(1.05); }
+
+/* Footer */
+footer {
+    background:#ff8aa0;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:992px){ .gallery { column-count:2; } }
+@media(max-width:600px){ 
+    header h1 { font-size:28px; }
+    header img { width:140px; }
+    nav a { display:block; margin:10px 0; }
+    .gallery { column-count:1; }
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <img src="images/logo.jpeg" alt="Logo">
+    <h1>Shine Squad Early Learners Child Care</h1>
+    <p>Where every child’s light shines bright!</p>
+    <a href="#contact" class="button">Schedule a Tour</a>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#curriculum">Curriculum</a>
+    <a href="#philosophy">My Philosophy</a>
+    <a href="#programs">Programs</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+    <h2>Welcome to Shine Squad Early Learners</h2>
+    <p>We provide a nurturing, safe, and engaging environment where children can learn, explore, and grow with confidence.</p>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>Shine Squad Early Learners is a licensed home daycare and preschool in Rockville, MD, serving infants, toddlers, and preschool-aged children.</p>
+    <p>Hi, my name is Sidra. I am a childcare provider with 13 years of experience and a proud mother. I bring preschool structure and best practices into a warm, home-based setting.</p>
+    <p>I am fully licensed to care for up to eight children and follow Office of Child Care and MCPS guidelines.</p>
+</section>
+
+<!-- Curriculum Section -->
+<section id="curriculum">
+    <h2>Curriculum</h2>
+    <p>I offer a play-based, age-appropriate curriculum focused on whole-child development including early literacy, numeracy, language, social-emotional growth, and motor skills.</p>
+    <p>Daily routines include circle time, story time, music & movement, arts & crafts, hands-on learning, and indoor/outdoor play.</p>
+</section>
+
+<!-- Philosophy Section -->
+<section id="philosophy">
+    <h2>My Philosophy</h2>
+    <p>Learning through play is the best way for children to explore creativity, curiosity, and independence. Every child is unique, and activities are thoughtfully designed to help them grow socially, emotionally, and intellectually.</p>
+</section>
+
+<!-- Programs Section -->
+<section id="programs">
+    <h2>Programs</h2>
+    <h3>Infants (1–2 Years)</h3>
+    <p>Sensory play, music, story time, and nurturing care.</p>
+    <h3>Toddlers (2–3 Years)</h3>
+    <p>Art activities, outdoor play, and social skill development.</p>
+    <h3>Preschool (3–5 Years)</h3>
+    <p>Early literacy, math basics, creativity, and school readiness.</p>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="images/photo2.jpeg" alt="Photo 2">
+        <img src="images/photo3.jpeg" alt="Photo 3">
+        <img src="images/photo4.jpeg" alt="Photo 4">
+        <img src="images/photo5.jpeg" alt="Photo 5">
+        <img src="images/photo6.jpeg" alt="Photo 6">
+        <img src="images/photo7.jpeg" alt="Photo 7">
+        <img src="images/photo8.jpeg" alt="Photo 8">
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 10634 Sawdust Cir, Rockville, MD 20850</p>
+    <p>📞 (240) 869-9982</p>
+    <p>✉️ shinesquadel@outlook.com</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Shine Squad Early Learners Child Care. All Rights Reserved.</p>
+</footer>
+
+<!-- Scroll Animation -->
+<script>
+window.addEventListener('scroll', () => {
+    const sections = document.querySelectorAll('section');
+    const images = document.querySelectorAll('.gallery img');
+    const trigger = window.innerHeight * 0.85;
+    sections.forEach(section => {
+        if(section.getBoundingClientRect().top < trigger){ section.classList.add('visible'); }
+    });
+    images.forEach(img => {
+        if(img.getBoundingClientRect().top < trigger){ img.classList.add('show'); }
+    });
+});
+</script>
+
+</body>
+</html>
